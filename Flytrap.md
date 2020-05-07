@@ -1,4 +1,4 @@
-Design of a flytrap
+Design of a flytrap, .STL files available in the project folder for 3D printing.
 
 ![](https://github.com/ViktorJager/CAD-Projects/blob/master/Flytrap/Flytrap.png?raw=true)
 
